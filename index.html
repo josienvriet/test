@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>agenda</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+
+  <div class="containerHome">
+
+    <!-- TASKBAR -->
+    <div class="taskbar">
+      <h1>JOURNAL</h1>
+
+      <div class="taskLinks">
+        <a href="index.html"> Home </a>
+        <a href="month.html"> Agenda </a>
+        <a href="profile.html"> Profile </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="information">
+    <h2>INFORMATION</h2>
+    <p> This Journal is for looking back and reflecting on your days. Enabling you to rate them and journal about
+      everything that has happened. You're able to write as much as you want, or keep it really short. It's up to you!
+      <br> In the calender, you're able to select a date, even if it has already passed, and rate it one out of five.
+      Next, you can write about your day, or whatever you want. </p>
+
+    <h3>PROFILE</h3>
+    <p>By creating a profile, your data will be stored, allowing you to look back on days previously filled out. It is
+      possible to use this journal without profile, but your days will reset whenever you close this website.</p>
+
+    <h3>PETS</h3>
+    <p>If you update your journal every day, you'll receive points which you can use to level up your pet. There are
+      different phases your pet will go through until their final version.</p>
+
+    <h3>CONTACT</h3>
+    <p>You can reach out to us, through this e-mail: <br></p>
+    <a>....@gmail.com</a> <br>
+    <p>Or you can fill out this form:</p>
+    <form class="formContact">
+      <label for="name">Your name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Type here..."><br>
+      <label for="inputContact">Question:</label><br>
+      <input type="text" id="inputContact" name="inputContact" placeholder="Type here..."><br>
+      <br>
+
+      <input type="submit" value="Submit">
+    </form>
+
+    <h3>FEEDBACK</h3>
+    <p>We would love to hear your feedback to improve this journal! If you've got anything to say, you can fill out this form: <br></p>
+    
+    <form class="formFeedback">
+      <label for="inputFeedback">Your feedback:</label><br>
+      <input type="text" id="inputFeedback" name="inputFeedback" placeholder="Type here..."><br>
+      
+      <p>Stars:</p>
+      <input type="radio" id="star1" name="starRating" value="star1" style="display: none;">
+      <label for="star1">
+        <img src="Images/Star.png" alt="A star" width="20px">
+      </label>
+      <input type="radio" id="star2" name="starRating" value="star2" style="display: none;">
+      <label for="star2">
+        <img src="Images/Star.png" alt="A star" width="20px">
+      </label>
+      <input type="radio" id="star3" name="starRating" value="star3" style="display: none;">
+      <label for="star3">
+        <img src="Images/Star.png" alt="A star" width="20px">
+      </label>
+      </label>
+      <input type="radio" id="star4" name="starRating" value="star4" style="display: none;">
+      <label for="star4">
+        <img src="Images/Star.png" alt="A star" width="20px">
+      </label>
+      </label>
+      <input type="radio" id="star5" name="starRating" value="star5" style="display: none;">
+      <label for="star5">
+        <img src="Images/Star.png" alt="A star" width="20px">
+      </label>
+
+      <br>
+      <input type="submit" value="Submit">
+    </form>
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
